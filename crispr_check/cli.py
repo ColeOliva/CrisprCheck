@@ -1,6 +1,7 @@
 
 import argparse
 import csv
+import sys
 
 from . import scoring, search
 from .visualization import plot_efficiency, print_summary_statistics
